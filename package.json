@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon backend/server.js",
-    "build": "npm install",
-    "start": "node backend/server.js"
+    "dev": "node init && nodemon backend/server.js",
+    "build": "node init && npm install",
+    "start": "node init && node backend/server.js"
   },
   "keywords": [],
   "author": "",
